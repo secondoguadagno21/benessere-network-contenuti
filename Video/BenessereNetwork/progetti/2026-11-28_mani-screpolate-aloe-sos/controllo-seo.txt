@@ -1,0 +1,19 @@
+OK    keyword 'mani screpolate' nel titolo
+OK    keyword nelle prime 2 righe della descrizione
+OK    keyword detta nelle prime 20 parole del gancio
+MANCA keyword detta almeno 2 volte nel video (ora 1)
+OK    keyword tra i tag
+MANCA hashtag #maniscrepolate in descrizione
+OK    titolo intero tra i tag
+OK    correlata 'pelle secca in inverno' nella descrizione o nel parlato
+OK    correlata 'aloe vera' nella descrizione o nel parlato
+OK    correlata 'crema mani' nella descrizione o nel parlato
+OK    correlata 'nocche screpolate' nella descrizione o nel parlato
+MANCA almeno una correlata o ricerca detta nel gancio
+OK    gancio di 15-25 s prima dell'intro col logo (ora 18.0 s)
+OK    CTA parlata a meta' video (commenta se anche tu... / iscriviti)
+OK    invito a iscriversi al canale detto nel video
+OK    invito a commentare detto nel video
+OK    almeno 3 ricerche reali ("come fare a...", "come risolvere...")
+MANCA link all'articolo in descrizione
+INFO  16 tag, 462/500 caratteri

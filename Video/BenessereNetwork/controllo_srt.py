@@ -19,6 +19,42 @@ def leggi_srt(p):
     return out
 
 
+UNITA = "zero uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove".split()
+DECINE = "_ _ venti trenta quaranta cinquanta sessanta settanta ottanta novanta".split()
+
+
+def in_lettere(n):
+    if n < 20:
+        return UNITA[n]
+    if n < 100:
+        d, u = DECINE[n // 10], n % 10
+        return (d[:-1] if u in (1, 8) else d) + (UNITA[u] if u else "")
+    if n < 1000:
+        return ("" if n < 200 else UNITA[n // 100]) + "cento" + (in_lettere(n % 100) if n % 100 else "")
+    return str(n)
+
+
+def norm(t):
+    """Come S.norm, ma con i numeri in lettere: whisper scrive 400 mg dove il copione dice quattrocento milligrammi."""
+    t = re.sub(r"(\d)\s*mg\b", r"\1 milligrammi", t)
+    return S.norm(re.sub(r"\d+", lambda m: in_lettere(int(m.group())), t))
+
+
+def riascolta(modello, wav, pezzi):
+    """Secondo giudizio, piu' severo: ogni sottotitolo, ritagliato dalla voce ai suoi tempi, deve contenere le sue parole.
+    pezzi = [(inizio, fine, testo)] in secondi dall'inizio della frase."""
+    x = S.pcm16k(wav)
+    if pezzi[0][0] > 0.6:   # parole della frase prima finite in questo ritaglio: errore vero
+        segs, _ = modello.transcribe(x[:int(pezzi[0][0] * 16000)], language="it", beam_size=5)
+        if len(norm("".join(s.text for s in segs))) > 3:
+            return False
+    for a, b, t in pezzi:
+        segs, _ = modello.transcribe(x[max(0, int((a - 0.12) * 16000)):int((b + 0.12) * 16000)], language="it", beam_size=5)
+        if difflib.SequenceMatcher(None, norm(t), norm("".join(s.text for s in segs))).ratio() < 0.85:
+            return False
+    return True
+
+
 def attacco(wav):
     """Secondo in cui parte davvero la voce, misurato dal volume (whisper segna 0,00 anche se c'e' una pausa)."""
     x = S.pcm16k(wav).astype(float)
@@ -43,17 +79,22 @@ def main():
                                      word_timestamps=True, beam_size=5, condition_on_previous_text=False)
         w = [{"w": x.word.strip(), "a": x.start, "b": x.end, "p": x.probability} for s in segs for x in s.words]
         parole = f["testo"].split()
-        uguale = difflib.SequenceMatcher(None, S.norm(f["testo"]), S.norm("".join(x["w"] for x in w))).ratio()
+        uguale = difflib.SequenceMatcher(None, norm(f["testo"]), norm(" ".join(x["w"] for x in w))).ratio()
         fiducia = sum(x["p"] for x in w) / max(1, len(w))
         tempi, _ = S.allinea_parole(parole, w)
         tempi = S.aggancia(tempi, parole, S.silenzi(prj / "lavoro" / "voce" / f"{f['n']:03d}.wav"))
-        i, scarti = 0, []
+        i, scarti, primo = 0, [], k
         while i < len(parole):
             t = tempi[i][0] if i else attacco(prj / "lavoro" / "voce" / f"{f['n']:03d}.wav")
             scarti.append((srt[k][0] - f["inizio"] - t, srt[k][2]))
             i += len(srt[k][2].split()); k += 1
         peggio = max(scarti, key=lambda x: abs(x[0]))
         ok = uguale >= 0.9 and fiducia >= 0.75 and abs(peggio[0]) <= 0.3
+        if not ok and uguale >= 0.9 and fiducia >= 0.75:
+            att = [srt[j][0] - f["inizio"] for j in range(primo, k)] + [f["durata"]]
+            ok = riascolta(modello, prj / "lavoro" / "voce" / f"{f['n']:03d}.wav",
+                           [(att[j], att[j + 1], srt[primo + j][2]) for j in range(k - primo)])
+            print(f"    frase {f['n']}: riascoltata pezzo per pezzo, {'giusta' if ok else 'NON torna'}")
         print(f"{'ok ' if ok else 'NO '} frase {f['n']:>2}: testo {uguale:.0%}, fiducia {fiducia:.0%}, "
               f"scarto max {peggio[0]:+.2f} s ({peggio[1]})")
         if not ok:

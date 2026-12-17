@@ -1165,6 +1165,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                       frasi_srt[-1])
             kw = parola_chiave(fr, override)
             if not coperto((inizio + fine) / 2):
+                for a, b, _ in cartelli:   # mai sopra un cartello nemmeno per un attimo: aspetta che esca
+                    if a <= inizio < b:
+                        inizio = b
+                    elif inizio < a < fine:
+                        fine = a
                 pop = r"{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}"
                 b = ass_testo(testo)
                 ev.append(f"Dialogue: 1,{ts_ass(inizio)},{ts_ass(fine)},Sub,,0,0,0,,{pop}"

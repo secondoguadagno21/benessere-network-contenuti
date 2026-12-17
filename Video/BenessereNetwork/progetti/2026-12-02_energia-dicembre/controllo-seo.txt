@@ -1,0 +1,18 @@
+OK    keyword 'stanchezza invernale' nel titolo
+OK    keyword nelle prime 2 righe della descrizione
+OK    keyword detta nelle prime 20 parole del gancio
+MANCA keyword detta almeno 2 volte nel video (ora 1)
+OK    keyword tra i tag
+OK    hashtag #stanchezzainvernale in descrizione
+OK    titolo intero tra i tag
+OK    correlata 'sempre stanco' nella descrizione o nel parlato
+OK    correlata 'come avere più energia' nella descrizione o nel parlato
+OK    correlata 'energia in inverno' nella descrizione o nel parlato
+MANCA almeno una correlata o ricerca detta nel gancio
+OK    gancio di 15-25 s prima dell'intro col logo (ora 21.8 s)
+OK    CTA parlata a meta' video (commenta se anche tu... / iscriviti)
+OK    invito a iscriversi al canale detto nel video
+OK    invito a commentare detto nel video
+OK    almeno 3 ricerche reali ("come fare a...", "come risolvere...")
+MANCA link all'articolo in descrizione
+INFO  17 tag, 498/500 caratteri
