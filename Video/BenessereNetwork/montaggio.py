@@ -64,7 +64,14 @@ def run(cmd, quiet=True):
 
 
 def ff(*args):
+    if "-filter_complex_script" in args and ffmpeg_versione() >= 8:   # opzione tolta nelle versioni nuove
+        args = ["-/filter_complex" if a == "-filter_complex_script" else a for a in args]
     return run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *args])
+
+
+def ffmpeg_versione():
+    m = re.search(r"version n?(\d+)", run(["ffmpeg", "-version"]).stdout)
+    return int(m.group(1)) if m else 0
 
 
 def durata(path):
@@ -1430,7 +1437,7 @@ def cmd_controllo(prj):
     frame = sorted(d.glob("f_*.jpg"))
     # fogli provini 4x4 (ogni foglio = 32 secondi) per la revisione visiva
     ff("-framerate", "1", "-i", d / "f_%04d.jpg", "-vf",
-       "drawtext=fontfile='" + str(FONT_BOLD).replace(":", "\\:") + "':text='%{eif\\:n*2\\:d}s':x=8:y=8:"
+       "drawtext=fontfile='" + str(FONT_BOLD).replace("\\", "/").replace(":", "\\:") + "':text='%{eif\\:n*2\\:d}s':x=8:y=8:"
        "fontsize=22:fontcolor=white:box=1:boxcolor=black@0.6,tile=4x4:padding=6:color=white",
        d / "provini_%02d.jpg")
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(video), "-vf",

@@ -17,12 +17,12 @@ Stati: `da fare` -> `audio pronto` (attesa SRT) -> `SRT ricevuto` -> `programmat
 |---|---|---|---|---|
 | mar 25/11 | 2026-11-25_pelle-secca-inverno | Pelle secca e spenta col freddo | Cofanetto Latte di Cammella e Oro | audio pronto |
 | ven 28/11 | 2026-11-28_mani-screpolate-aloe-sos | Mani screpolate, pronto soccorso della pelle | Cofanetto Aloe Vera SOS | audio pronto |
-| mar 02/12 | 2026-12-02_energia-dicembre | Arrivare a dicembre senza energie | Vitality Complete Kit | da fare |
+| mar 02/12 | 2026-12-02_energia-dicembre | Arrivare a dicembre senza energie | Vitality Complete Kit | audio pronto (03/12, in ritardo: nuova data da decidere) |
 | ven 05/12 | 2026-12-05_regali-benessere-40-euro | Regali di benessere sotto i 40 euro | Queen Peach / Cofanetto Aloe SOS | da fare |
 | mar 09/12 | 2026-12-09_quanti-caffe-dicembre | "Quanti caffe' bevi a dicembre?" | Caffe' al Ganoderma | da fare |
 | ven 12/12 | 2026-12-12_regali-per-lui | Regali per lui | Linea Uomo Aloe + profumi | da fare |
 | mar 16/12 | 2026-12-16_pancia-gonfia-cene | Pancia gonfia dopo cene e aperitivi | Enzimi e Paraprobiotici | da fare |
-| ven 19/12 | 2026-12-19_abbuffate-natale | Le abbuffate di Natale senza perdere il controllo | Total Complete | da fare |
+| ven 19/12 | 2026-12-19_abbuffate-natale | Le abbuffate di Natale senza perdere il controllo | Total Complete | programmato 19/12 ore 9:00, YouTube a5_HCid9rtw |
 | mar 23/12 | 2026-12-23_stress-feste | Stress da feste e notti corte | Olii essenziali | da fare |
 | mar 30/12 | 2026-12-30_rimettersi-in-sesto | Il giorno dopo: rimettersi in sesto | Detox Basic Aloe 98% | da fare |
 | ven 02/01 | 2027-01-02_buoni-propositi | Buoni propositi che durano | Slim Start Pack | da fare |
