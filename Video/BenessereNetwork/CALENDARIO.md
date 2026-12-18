@@ -15,7 +15,7 @@ Stati: `da fare` -> `audio pronto` (attesa SRT) -> `SRT ricevuto` -> `programmat
 
 | Uscita | Cartella progetto | Tema (bisogno) | Prodotto protagonista | Stato |
 |---|---|---|---|---|
-| mar 25/11 | 2026-11-25_pelle-secca-inverno | Pelle secca e spenta col freddo | Cofanetto Latte di Cammella e Oro | programmato 18/12/2026, YouTube Jx75g2cSDwE |
+| mar 25/11 | 2026-11-25_pelle-secca-inverno | Pelle secca e spenta col freddo | Cofanetto Latte di Cammella e Oro | pubblicato 18/12/2026, YouTube Jx75g2cSDwE |
 | ven 28/11 | 2026-11-28_mani-screpolate-aloe-sos | Mani screpolate, pronto soccorso della pelle | Cofanetto Aloe Vera SOS | programmato 21/12/2026, YouTube v2ancWa00V8 |
 | mar 02/12 | 2026-12-02_energia-dicembre | Arrivare a dicembre senza energie | Vitality Complete Kit | programmato 22/12/2026, YouTube k89niaoO_6w |
 | ven 05/12 | 2026-12-05_regali-benessere-40-euro | Regali di benessere sotto i 40 euro | Queen Peach / Cofanetto Aloe SOS | da fare |
