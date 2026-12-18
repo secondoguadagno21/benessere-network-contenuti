@@ -651,6 +651,8 @@ def cmd_visual(prj):
             s["file"] = str(scarica(prj, s).relative_to(prj))
         print(f"  [{i + 1}/{len(timeline)}] frase {s['frase']}: {s['tipo']} {s['id']} "
               f"{s['durata']:.1f}s  '{s['query']}'")
+    import prodotto_schermo
+    prodotto_schermo.applica(prj, progetto(prj), timeline)
     (lavoro(prj) / "timeline.json").write_text(json.dumps(timeline, indent=1, ensure_ascii=False))
     scrivi_crediti(prj, timeline)
     print(f"Visual pronto: {len(timeline)} inquadrature, nessuna ripetuta.")
@@ -747,6 +749,15 @@ def sfondo_cartello(prj, variante):
 
 
 def render_inquadratura(prj, s, idx, durata_out):
+    if s.get("schermo"):   # prodotto scontornato: da solo (vetrina, foto) oppure accanto alla clip
+        import prodotto_schermo
+        c = s["schermo"]
+        out = lavoro(prj, "inquadrature") / f"{idx:03d}_{s['id']}_{c['modo']}_{Path(c['file']).stem}_{durata_out:.2f}.mp4"
+        if out.exists():
+            return out
+        clip = render_inquadratura(prj, {k: v for k, v in s.items() if k != "schermo"}, idx, durata_out) \
+            if c["modo"] == "accanto" else None
+        return prodotto_schermo.render(prj, c, max(1, round(durata_out * FPS)), FPS, out, clip)
     out = lavoro(prj, "inquadrature") / f"{idx:03d}_{s['id']}_{durata_out:.2f}.mp4"
     if out.exists():
         return out
@@ -991,6 +1002,8 @@ def eventi_mix(prj, totale):
     for s in timeline:
         a, d = s["inizio"], s["durata"]
         e = a + d
+        if s.get("schermo") and s["schermo"]["modo"] != "foto":
+            sfx += [[a, "whoosh", 0.45], [a + 0.45, "pop", 0.6]]
         if s["tipo"] == "cartello":
             g = s["grafica"]
             tipo = g["tipo"]

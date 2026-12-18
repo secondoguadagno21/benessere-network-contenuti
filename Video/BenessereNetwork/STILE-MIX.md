@@ -39,7 +39,19 @@ barra di avanzamento verde in alto; sotto i cartelli a tutto schermo i sottotito
 - `IA`: 5-7 immagini per video, sulle frasi "concettuali" dove una clip stock sarebbe generica.
 - `PAROLA`: 4-8 per video, su numeri e parole chiave (anche la keyword principale).
 - Chiamata all'azione finale: niente cartelli, solo immagini + schermata finale.
-- Regole di sempre: niente brand, prodotti, prezzi o loghi (regola attuale); claim solo conformi UE.
+- Il prodotto si vede, scontornato, nei momenti giusti (David, 18/12/2026: sostituisce il vecchio "niente prodotti").
+  Niente prezzi a schermo; claim solo conformi UE.
+
+## Prodotto a schermo (`prodotto_schermo.py`)
+Si imposta in `progetto.json` con `prodotto_schermo` (esempio e modi in testa al file). Scaletta di partenza, 4-5 apparizioni:
+1. **mai nel gancio** ne' nella parte dei consigli: prima si aiuta, poi si presenta;
+2. `vetrina` nell'istante in cui la voce lo nomina per la prima volta;
+3. `contesto` subito dopo: una persona che lo usa (immagine IA con tavolo libero a destra, confezione vera sopra);
+4. `accanto` mentre la voce spiega come si usa (clip di mani o gesto, senza volti riconoscibili);
+5. `foto` oppure `accanto` alla chiamata finale, quando si parla di riceverlo a casa.
+Mai sulle avvertenze ("chiedi al medico"), ne' dove la voce invita a ridurre il consumo. Confezioni pronte in
+`assets/prodotti/`; una nuova si scontorna con rembg (`isnet-general-use`), poi si guarda: le scatole scure
+vanno ritagliate sugli spigoli. La confezione e' sempre la foto vera, mai ridisegnata dall'IA.
 
 ## Immagini IA (Canva) - catena verificata
 1. `python3 montaggio.py ia PROGETTO` -> elenco delle immagini richieste e dei file mancanti.
