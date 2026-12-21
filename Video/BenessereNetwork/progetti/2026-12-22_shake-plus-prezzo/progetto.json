@@ -7,7 +7,7 @@
   "finale_bottone": "ISCRIVITI  +  CAMPANELLA",
   "link": "https://shop.benesserenetwork.com/shake-plus-prezzo/",
   "titolo": "Shake Plus prezzo 2026: quale versione CONVIENE davvero? Il conto a porzione",
-  "descrizione": "Shake Plus prezzo: quanto costa davvero e quale versione conviene? In questo video ti faccio il conto che fanno in pochi, il costo a porzione: le 4 versioni (450 g, 750 g, Low Carb, Low Sugar), gli 8 gusti, i valori in etichetta e quale scegliere per iniziare.\n\n📖 Prezzi aggiornati, tabella completa e valori nutrizionali nell'articolo:\n{LINK}\n\n💬 Vuoi un consiglio sulla versione giusta per te? Scrivimi su WhatsApp al +39 353 492 5348 👉 https://wa.me/393534925348\n\n🛒 Registrati come CLIENTE per riceverlo a casa:\nhttps://etnawellness.com/register?sponsor=159231&tipo=cliente\n\n🚀 Registrati come INCARICATO se ti piacerebbe farlo conoscere e costruirti un'attività tua:\nhttps://etnawellness.com/register?sponsor=6935367&tipo=incaricato\n\n⏱️ CAPITOLI\n{CAPITOLI}\n\n💬 Scrivimi nei commenti: quale gusto proveresti per primo?\n🔔 Iscriviti al canale e attiva la campanella.\n\nℹ️ Chi parla è un Distributore Indipendente Etna Wellness. Prezzi indicativi a dicembre 2026: fanno fede quelli dello shop. Shake Plus si usa secondo le indicazioni della confezione, all'interno di una dieta varia ed equilibrata e di uno stile di vita sano. In gravidanza, durante l'allattamento, se assumi farmaci o hai esigenze particolari, parlane con il tuo medico. Le informazioni di questo video non sostituiscono il parere medico.\n\n#shakeplus #etnawellness #colazione",
+  "descrizione": "Shake Plus prezzo: quanto costa davvero e quale versione conviene? In questo video ti faccio il conto che fanno in pochi, il costo a porzione: le 4 versioni (450 g, 750 g, Low Carb, Low Sugar), gli 8 gusti, i valori in etichetta e quale scegliere per iniziare.\n\nNel video: Shake Plus gusti (vaniglia, cioccolato, fragola, caramello e gli altri), Shake Plus Low Carb e Low Sugar a confronto, Shake Plus valori nutrizionali per porzione da 25 g.\n\n📖 Prezzi aggiornati, tabella completa e valori nutrizionali nell'articolo:\n{LINK}\n\n💬 Vuoi un consiglio sulla versione giusta per te? Scrivimi su WhatsApp al +39 353 492 5348 👉 https://wa.me/393534925348\n\n🛒 Registrati come CLIENTE per riceverlo a casa:\nhttps://etnawellness.com/register?sponsor=159231&tipo=cliente\n\n🚀 Registrati come INCARICATO se ti piacerebbe farlo conoscere e costruirti un'attività tua:\nhttps://etnawellness.com/register?sponsor=6935367&tipo=incaricato\n\n⏱️ CAPITOLI\n{CAPITOLI}\n\n💬 Scrivimi nei commenti: quale gusto proveresti per primo?\n🔔 Iscriviti al canale e attiva la campanella.\n\nℹ️ Chi parla è un Distributore Indipendente Etna Wellness. Prezzi indicativi a dicembre 2026: fanno fede quelli dello shop. Shake Plus si usa secondo le indicazioni della confezione, all'interno di una dieta varia ed equilibrata e di uno stile di vita sano. In gravidanza, durante l'allattamento, se assumi farmaci o hai esigenze particolari, parlane con il tuo medico. Le informazioni di questo video non sostituiscono il parere medico.\n\n#shakeplusprezzo #shakeplus #etnawellness",
   "capitoli": {
     "GANCIO": "Shake Plus prezzo: quanto costa davvero?",
     "PARTE 1": "Parte 1: le 4 versioni",
@@ -87,5 +87,28 @@
   "finale_righe": [
     "Scrivi nei commenti il gusto che proveresti",
     "Link all'articolo nel primo commento"
-  ]
+  ],
+  "prodotto_schermo": {
+    "file": "assets/prodotti/shake-plus.png",
+    "nome": "SHAKE PLUS",
+    "sfondo": "assets/prodotti/sfondi/tavolo-legno.jpg",
+    "foto": "assets/prodotti/shake-plus_foto.jpg",
+    "scene": [
+      [
+        5,
+        0,
+        "vetrina"
+      ],
+      [
+        17,
+        1,
+        "accanto"
+      ],
+      [
+        21,
+        2,
+        "foto"
+      ]
+    ]
+  }
 }

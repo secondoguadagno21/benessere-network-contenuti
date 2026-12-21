@@ -1,0 +1,18 @@
+OK    keyword 'shake plus prezzo' nel titolo
+OK    keyword nelle prime 2 righe della descrizione
+OK    keyword detta nelle prime 20 parole del gancio
+MANCA keyword detta almeno 2 volte nel video (ora 1)
+OK    keyword tra i tag
+OK    hashtag #shakeplusprezzo in descrizione
+OK    titolo intero tra i tag
+OK    correlata 'shake plus gusti' nella descrizione o nel parlato
+OK    correlata 'shake plus low carb' nella descrizione o nel parlato
+OK    correlata 'shake plus valori nutrizionali' nella descrizione o nel parlato
+MANCA almeno una correlata o ricerca detta nel gancio
+OK    gancio di 15-25 s prima dell'intro col logo (ora 18.9 s)
+OK    CTA parlata a meta' video (commenta se anche tu... / iscriviti)
+OK    invito a iscriversi al canale detto nel video
+OK    invito a commentare detto nel video
+OK    almeno 3 ricerche reali ("come fare a...", "come risolvere...")
+OK    link all'articolo in descrizione
+INFO  15 tag, 492/500 caratteri
