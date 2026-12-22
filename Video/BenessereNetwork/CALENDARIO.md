@@ -23,7 +23,7 @@ Stati: `da fare` -> `audio pronto` (attesa SRT) -> `SRT ricevuto` -> `programmat
 | ven 12/12 | 2026-12-12_regali-per-lui | Regali per lui | Linea Uomo Aloe + profumi | pubblicato 17/12/2026, YouTube y8WgvSmoE-U |
 | mar 16/12 | 2026-12-16_pancia-gonfia-cene | Pancia gonfia dopo cene e aperitivi | Enzimi e Paraprobiotici | da fare |
 | ven 19/12 | 2026-12-19_abbuffate-natale | Le abbuffate di Natale senza perdere il controllo | Total Complete | programmato 19/12 ore 9:00, YouTube a5_HCid9rtw |
-| mar 22/12 | 2026-12-22_shake-plus-prezzo | Shake Plus prezzo: quale versione conviene (articolo shop /shake-plus-prezzo/) | Shake Plus (450 g, 750 g, Low Carb, Low Sugar) | copione pronto 21/12 (richiesta di David: e' il video di domani, da incorporare nell'articolo shop 6976) |
+| mar 22/12 | 2026-12-22_shake-plus-prezzo | Shake Plus prezzo: quale versione conviene (articolo shop /shake-plus-prezzo/) | Shake Plus (450 g, 750 g, Low Carb, Low Sugar) | pubblicato 22/12/2026, YouTube 5BT-yDvrIno (incorporato nell'articolo shop 6976) |
 | mar 23/12 | 2026-12-23_stress-feste | Stress da feste e notti corte | Olii essenziali | da fare |
 | mar 30/12 | 2026-12-30_rimettersi-in-sesto | Il giorno dopo: rimettersi in sesto | Detox Basic Aloe 98% | da fare |
 | ven 02/01 | 2027-01-02_buoni-propositi | Buoni propositi che durano | Slim Start Pack | da fare |
