@@ -17,7 +17,7 @@ Stati: `da fare` -> `audio pronto` (attesa SRT) -> `SRT ricevuto` -> `programmat
 |---|---|---|---|---|
 | mar 25/11 | 2026-11-25_pelle-secca-inverno | Pelle secca e spenta col freddo | Cofanetto Latte di Cammella e Oro | pubblicato 18/12/2026, YouTube Jx75g2cSDwE |
 | ven 28/11 | 2026-11-28_mani-screpolate-aloe-sos | Mani screpolate, pronto soccorso della pelle | Cofanetto Aloe Vera SOS | programmato sab 26/12/2026 ore 9:00 (data impostata su YouTube il 22/12), YouTube v2ancWa00V8 |
-| mar 02/12 | 2026-12-02_energia-dicembre | Arrivare a dicembre senza energie | Vitality Complete Kit | programmato mer 23/12/2026 ore 9:00 (data impostata su YouTube il 22/12), YouTube k89niaoO_6w |
+| mar 02/12 | 2026-12-02_energia-dicembre | Arrivare a dicembre senza energie | Vitality Complete Kit | pubblicato 23/12/2026 ore 9:00, YouTube k89niaoO_6w (video nella scheda prodotto 4825; post Facebook gia' uscito il 22/12) |
 | ven 05/12 | 2026-12-05_regali-benessere-40-euro | Regali di benessere sotto i 40 euro | Queen Peach / Cofanetto Aloe SOS | da fare |
 | mar 09/12 | 2026-12-09_quanti-caffe-dicembre | "Quanti caffe' bevi a dicembre?" | Caffe' al Ganoderma | programmato mar 29/12/2026 ore 9:00 (data impostata su YouTube il 22/12), YouTube MYIPwjhDUDA |
 | ven 12/12 | 2026-12-12_regali-per-lui | Regali per lui | Linea Uomo Aloe + profumi | pubblicato 17/12/2026, YouTube y8WgvSmoE-U |
