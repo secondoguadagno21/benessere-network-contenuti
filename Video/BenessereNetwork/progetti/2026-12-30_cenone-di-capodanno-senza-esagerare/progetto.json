@@ -1,0 +1,113 @@
+{
+  "stile": "mix",
+  "srt_base": "voce",
+  "sottotitoli_srt": "sottotitoli.srt",
+  "capitolo_intro": "Intro",
+  "finale_titolo": "ISCRIVITI AL CANALE",
+  "finale_bottone": "ISCRIVITI  +  CAMPANELLA",
+  "finale_righe": [
+    "Scrivi nei commenti: cotechino o zampone?",
+    "I link sono nel primo commento"
+  ],
+  "link": "https://shop.benesserenetwork.com/prodotto/shake-plus-sostituto-pasto-etna-wellness/",
+  "articolo_previsto": "https://benesserenetwork.com/cenone-di-capodanno-senza-esagerare/",
+  "titolo": "Cenone di Capodanno: come arrivare a mezzanotte SENZA scoppiare",
+  "descrizione": "Cenone di Capodanno: cosa mangiare il 31 dicembre per arrivare a mezzanotte senza scoppiare. In questo video ti accompagno ora per ora: la colazione delle 8, il pranzo delle 13, gli antipasti delle 20, la pausa delle 22 e la colazione del primo gennaio.\n\nNel video trovi cosa mangiare prima del cenone di Capodanno, cosa mangiare a pranzo il 31 dicembre, la regola dei tre antipasti e cosa mangiare dopo il cenone, senza digiuni.\n\n💬 Vuoi capire quale Shake Plus fa per te? Scrivimi su WhatsApp al +39 353 492 5348 👉 https://wa.me/393534925348\n\n🛒 Registrati come CLIENTE per riceverlo a casa:\nhttps://etnawellness.com/register?sponsor=159231&tipo=cliente\n\n🚀 Registrati come INCARICATO se ti piacerebbe farlo conoscere e costruirti un'attività tua:\nhttps://etnawellness.com/register?sponsor=6935367&tipo=incaricato\n\n📖 La scheda di Shake Plus:\n{LINK}\n\n⏱️ CAPITOLI\n{CAPITOLI}\n\n💬 Scrivimi nei commenti: cotechino o zampone? Da che parte stai?\n🔔 Iscriviti al canale e attiva la campanella.\n\nℹ️ Chi parla è un Distributore Indipendente Etna Wellness. Shake Plus è un integratore alimentare: si usa secondo le indicazioni della confezione e non sostituisce una dieta varia ed equilibrata e uno stile di vita sano. Contiene soia. In gravidanza, durante l'allattamento, se assumi farmaci o hai esigenze particolari, parlane con il tuo medico. Le informazioni di questo video non sostituiscono il parere medico. Se bevi, non guidare.\n\n#cenonedicapodanno #capodanno #etnawellness",
+  "capitoli": {
+    "GANCIO": "Cenone di Capodanno: pieno alle 22?",
+    "ORE 8": "Ore 8: la colazione vera",
+    "ORE 13": "Ore 13: il pranzo furbo",
+    "ORE 20": "Ore 20: tre antipasti",
+    "ORE 22": "Ore 22: tutti in piedi",
+    "GENNAIO 1": "Gennaio 1: la mattina dopo",
+    "CHIAMATA ALL'AZIONE": "Il tuo 31 dicembre in breve"
+  },
+  "etichette_sezioni": {
+    "ORE 8": "Ore 8",
+    "ORE 13": "Ore 13",
+    "ORE 20": "Ore 20",
+    "ORE 22": "Ore 22",
+    "GENNAIO 1": "1 gennaio"
+  },
+  "keyword": "cenone di capodanno",
+  "keyword_correlate": [
+    "cosa mangiare prima del cenone",
+    "cosa mangiare a pranzo il 31 dicembre",
+    "cosa mangiare dopo il cenone"
+  ],
+  "ricerche": [
+    "cosa mangiare prima del cenone di capodanno",
+    "cosa mangiare il 31 dicembre a pranzo",
+    "cosa mangiare dopo il cenone di capodanno",
+    "come non esagerare al cenone"
+  ],
+  "tag": [
+    "cenone di capodanno",
+    "capodanno",
+    "31 dicembre",
+    "antipasti capodanno",
+    "cotechino e lenticchie",
+    "abbuffate",
+    "shake plus"
+  ],
+  "parole_evidenziate": {
+    "1": "capodanno",
+    "2": "divano",
+    "3": "cenone",
+    "4": "mezzanotte",
+    "5": "colazione",
+    "6": "saldi",
+    "7": "calma",
+    "8": "proteine",
+    "9": "appetito",
+    "10": "dodici",
+    "11": "tre",
+    "12": "acqua",
+    "13": "commenti",
+    "14": "alzati",
+    "15": "bis",
+    "16": "mezzanotte",
+    "17": "digiuni",
+    "18": "shake",
+    "19": "misurino",
+    "20": "proteine",
+    "21": "soia",
+    "22": "capodanno",
+    "23": "whatsapp",
+    "24": "incaricato",
+    "25": "iscriviti"
+  },
+  "pause_extra": {
+    "24": 1.0
+  },
+  "miniatura_frase": 2,
+  "miniatura_testo": [
+    "PIENO",
+    "ALLE 22?"
+  ],
+  "miniatura_badge": "ORA PER ORA",
+  "prodotto_schermo": {
+    "file": "assets/prodotti/shake-plus.png",
+    "nome": "SHAKE PLUS",
+    "sfondo": "assets/prodotti/sfondi/tavolo-legno.jpg",
+    "foto": "assets/prodotti/shake-plus_foto.jpg",
+    "scene": [
+      [
+        18,
+        1,
+        "vetrina"
+      ],
+      [
+        19,
+        0,
+        "accanto"
+      ]
+    ]
+  },
+  "musica_brani": [
+    "4 - CHILL E RITMO/Alternate - Vibe Tracks.mp3",
+    "1 - ALLEGRA E DIVERTENTE/One Time - Jeremy Black.mp3",
+    "1 - ALLEGRA E DIVERTENTE/Pure Magic - Chris Haugen.mp3"
+  ],
+  "musica_crediti": "Alternate (Vibe Tracks), One Time (Jeremy Black), Pure Magic (Chris Haugen), da 00 MUSICA, nessuna citazione obbligatoria"
+}

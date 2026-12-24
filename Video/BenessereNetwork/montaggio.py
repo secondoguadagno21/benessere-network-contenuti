@@ -962,6 +962,8 @@ def pillola(w, h):
 
 
 EMOJI_FONT = Path("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")
+if not EMOJI_FONT.exists():   # sul PC di David (Windows)
+    EMOJI_FONT = Path("C:/Windows/Fonts/seguiemj.ttf")
 RE_EMOJI = re.compile("^([\U0001F000-\U0001FAFF\u2190-\u21FF\u2300-\u23FF\u2460-\u27BF\u2B00-\u2BFF\uFE0F\u200D]+)\\s*(.*)$")
 
 
@@ -1239,6 +1241,37 @@ def musica_continua(brano, durata_min, out):
     return out
 
 
+MUSICA_COMUNE = next((d / "00 MUSICA" for d in BASE.parents if (d / "00 MUSICA").is_dir()), None)
+
+
+def musica_mescolata(nomi, durata_min, out):
+    """Piu' brani dell'archivio "00 MUSICA" nello stesso video (regola di David del 16/12/2026), uno dopo l'altro
+    con le code sovrapposte. Ogni brano e' portato allo stesso volume e tagliato in parti uguali.
+    nomi = percorsi dentro "00 MUSICA", es. "4 - CHILL E RITMO/Spoons - Telecasted.mp3"."""
+    if not MUSICA_COMUNE:
+        raise SystemExit("Cartella '00 MUSICA' non trovata: serve per i brani di 'musica_brani'.")
+    xf, n = cfg().get("musica_sovrapposizione", 4.0), len(nomi)
+    parte = (durata_min + xf * (n - 1)) / n + 0.5
+    pezzi = []
+    for k, nome in enumerate(nomi):
+        src = MUSICA_COMUNE / nome
+        if not src.exists():
+            raise SystemExit(f"Brano non trovato in 00 MUSICA: {nome}")
+        giro = musica_continua(src, parte, out.with_name(f"musica_{k}.wav"))
+        pezzo = out.with_name(f"musica_{k}_pari.wav")
+        ff("-i", giro, "-t", f"{parte:.3f}", "-af", "loudnorm=I=-12:TP=-1:LRA=11", "-ar", "48000", pezzo)
+        pezzi.append(pezzo)
+    if n == 1:
+        shutil.copy(pezzi[0], out)
+        return out
+    fc, prec = "", "[0:a]"
+    for i in range(1, n):
+        fc += f"{prec}[{i}:a]acrossfade=d={xf}:c1=tri:c2=tri[x{i}];"
+        prec = f"[x{i}]"
+    ff(*[a for q in pezzi for a in ("-i", q)], "-filter_complex", fc.rstrip(";"), "-map", prec, out)
+    return out
+
+
 def sfx_file(prj, nome):
     """Effetti sonori dello stile mix, sintetizzati con ffmpeg (nessun file da scaricare, nessuna licenza)."""
     out = lavoro(prj, "sfx") / f"{nome}.wav"
@@ -1370,10 +1403,14 @@ def cmd_monta(prj):
     # 4) musica con ducking + loudness -14 LUFS
     brani = sorted([x for x in (BASE / "musiche").glob("*") if x.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg")])
     mix = lavoro(prj) / "audio_mix.wav"
-    if brani:
-        brano = BASE / "musiche" / p["musica"] if p.get("musica") else brani[zlib.crc32(prj.name.encode()) % len(brani)]
-        print(f"  musica: {brano.name}")
-        brano = musica_continua(brano, totale, lavoro(prj) / "musica_continua.wav")
+    if brani or p.get("musica_brani"):
+        if p.get("musica_brani"):   # regola: sottofondi solo da "00 MUSICA", piu' brani nello stesso video
+            print(f"  musica da 00 MUSICA: {', '.join(p['musica_brani'])}")
+            brano = musica_mescolata(p["musica_brani"], totale, lavoro(prj) / "musica_continua.wav")
+        else:
+            brano = BASE / "musiche" / p["musica"] if p.get("musica") else brani[zlib.crc32(prj.name.encode()) % len(brani)]
+            print(f"  musica: {brano.name} (ATTENZIONE: non viene da 00 MUSICA, usa \"musica_brani\")")
+            brano = musica_continua(brano, totale, lavoro(prj) / "musica_continua.wav")
         fcx = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume={c['musica_volume']},"
                f"afade=t=in:d=1.5[m];[0:a]aformat=channel_layouts=stereo,asplit=2[v1][v2];"
                f"[m][v1]sidechaincompress=threshold=0.02:ratio=12:attack=20:release=500:makeup=1[md];"

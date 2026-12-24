@@ -71,3 +71,8 @@ voci di elenco), ding (contatore e checklist), tick (contatore), swish (barrato)
 ## Collaudo
 `montaggio.py tutto PROGETTO`, poi controllare provini e fotogrammi dei cartelli: testo leggibile, senza
 refusi, dentro lo schermo. Anteprima 720p all'utente prima di pubblicare.
+
+## Musica solo da "00 MUSICA" (regola di David, 16/12/2026)
+In progetto.json: `"musica_brani": ["4 - CHILL E RITMO/brano.mp3", "1 - ALLEGRA E DIVERTENTE/brano.mp3"]`, 2-3 brani di gruppi diversi, mescolati dal motore.
+Si scelgono con `python musica.py scegli GRUPPO --per benessere` (dentro 00 MUSICA). Se esce una CITAZIONE, va in descrizione.
+Nel cloud la cartella non esiste: questi video si montano dal PC.
