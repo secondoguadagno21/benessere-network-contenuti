@@ -40,7 +40,7 @@ Dettagli (gancio, scaletta, avvertenze, articolo): `PROGRAMMAZIONE BENESSERE NET
 
 | Uscita | Cartella progetto | Tema (bisogno) | Prodotto protagonista | Stato |
 |---|---|---|---|---|
-| sab 26/12 | 2026-12-26_cosa-fare-dopo-un-abbuffata | Cosa fare dopo un'abbuffata: l'ERRORE del giorno dopo | Aloe Pesca | pronto, aspetta ok di David (non caricato) |
+| sab 26/12 | 2026-12-26_cosa-fare-dopo-un-abbuffata | Cosa fare dopo un'abbuffata: l'ERRORE del giorno dopo | Aloe Pesca | programmato 26/12 ore 9 (https://www.youtube.com/watch?v=yOsJ2X9ssTk) |
 | dom 27/12 | 2026-12-27_pancia-gonfia-dopo-mangiato | Pancia gonfia dopo mangiato? Le 5 ABITUDINI che la gonfiano a tavola | Enzimi e Paraprobiotici | da fare |
 | lun 28/12 | 2026-12-28_fame-nervosa-come-bloccarla | Fame nervosa a Natale: come BLOCCARLA con i dolci ancora in casa | GlyPoint Drops | da fare |
 | mar 29/12 | 2026-12-29_digestione-lenta | Digestione lenta e sonno dopo pranzo: 4 MOSSE per alzarti da tavola | Tea Dren Infuso Forte | da fare |
