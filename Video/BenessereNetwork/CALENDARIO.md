@@ -44,7 +44,7 @@ Dettagli (gancio, scaletta, avvertenze, articolo): `PROGRAMMAZIONE BENESSERE NET
 | dom 27/12 | 2026-12-27_pancia-gonfia-dopo-mangiato | Pancia gonfia dopo mangiato? Le 5 ABITUDINI che la gonfiano a tavola | Enzimi e Paraprobiotici | da fare |
 | lun 28/12 | 2026-12-28_fame-nervosa-come-bloccarla | Fame nervosa a Natale: come BLOCCARLA con i dolci ancora in casa | GlyPoint Drops | da fare |
 | mar 29/12 | 2026-12-29_digestione-lenta | Digestione lenta e sonno dopo pranzo: 4 MOSSE per alzarti da tavola | Tea Dren Infuso Forte | da fare |
-| mer 30/12 | 2026-12-30_cenone-di-capodanno-senza-esagerare | Cenone di Capodanno: come arrivare a mezzanotte SENZA scoppiare | Shake Plus | pronto, aspetta ok di David (non caricato) |
+| mer 30/12 | 2026-12-30_cenone-di-capodanno-senza-esagerare | Cenone di Capodanno: come arrivare a mezzanotte SENZA scoppiare | Shake Plus | programmato 30/12/2026 ore 9:00, YouTube yV6IDA0OiDM; primo commento da mettere dopo l'uscita |
 | sab 02/01 | 2027-01-02_detox-dopo-le-feste | Detox dopo le feste: cosa serve davvero e cosa è una BUFALA | Detox Basic (kit) | da fare |
 | dom 03/01 | 2027-01-03_come-smettere-di-mangiare-dolci | Come smettere di mangiare dolci dopo le feste (SENZA eliminarli) | GlyPoint Drops | da fare |
 | lun 04/01 | 2027-01-04_come-sgonfiare-la-pancia-dopo-le-feste | Come sgonfiare la pancia dopo le feste: 5 GESTI da fare ogni giorno | Tea Dren Mix | da fare |
