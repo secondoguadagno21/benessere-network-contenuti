@@ -16,7 +16,7 @@ Stati: `da fare` -> `audio pronto` (attesa SRT) -> `SRT ricevuto` -> `programmat
 | Uscita | Cartella progetto | Tema (bisogno) | Prodotto protagonista | Stato |
 |---|---|---|---|---|
 | mar 25/11 | 2026-11-25_pelle-secca-inverno | Pelle secca e spenta col freddo | Cofanetto Latte di Cammella e Oro | pubblicato 18/12/2026, YouTube Jx75g2cSDwE |
-| ven 28/11 | 2026-11-28_mani-screpolate-aloe-sos | Mani screpolate, pronto soccorso della pelle | Cofanetto Aloe Vera SOS | non in elenco dal 23/12 (gia' nella scheda prodotto 4856 e nel post Facebook del 21/12), pubblico su YouTube sab 26/12/2026, YouTube v2ancWa00V8 |
+| ven 28/11 | 2026-11-28_mani-screpolate-aloe-sos | Mani screpolate, pronto soccorso della pelle | Cofanetto Aloe Vera SOS | non in elenco dal 23/12 (gia' nella scheda prodotto 4856 e nel post Facebook del 21/12), pubblico su YouTube dom 27/12/2026 ore 9 (ok di David del 25/12), YouTube v2ancWa00V8 |
 | mar 02/12 | 2026-12-02_energia-dicembre | Arrivare a dicembre senza energie | Vitality Complete Kit | pubblicato 23/12/2026 ore 9:00, YouTube k89niaoO_6w (video nella scheda prodotto 4825; post Facebook gia' uscito il 22/12) |
 | ven 05/12 | 2026-12-05_regali-benessere-40-euro | Regali di benessere sotto i 40 euro | Queen Peach / Cofanetto Aloe SOS | da ricollocare (22/12/2026) |
 | mar 09/12 | 2026-12-09_quanti-caffe-dicembre | "Quanti caffe' bevi a dicembre?" | Caffe' al Ganoderma | DA CONFERMARE CON DAVID: sospeso il 22/12/2026 (argomento cambiato), ma il 23/12 segnato pubblico per mar 29/12; YouTube MYIPwjhDUDA non in elenco (gia' nella scheda prodotto 6195) |
