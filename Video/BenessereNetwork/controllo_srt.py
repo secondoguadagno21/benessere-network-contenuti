@@ -67,6 +67,7 @@ def main():
     from faster_whisper import WhisperModel
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(); ap.add_argument("progetto"); ap.add_argument("--modello", default="medium")
+    ap.add_argument("--frasi", help="solo queste frasi, es. 1-9: per dividere il controllo in piu' parti insieme")
     a = ap.parse_args()
     prj = M.BASE / "progetti" / a.progetto if hasattr(M, "BASE") else S.BASE / "progetti" / a.progetto
     frasi = M.frasi_con_tempi(prj)
@@ -74,7 +75,13 @@ def main():
     if " ".join(t for _, _, t in srt).split() != " ".join(f["testo"] for f in frasi).split():
         raise SystemExit("FERMO: il testo dei sottotitoli non e' identico al copione.")
     modello, k, problemi = WhisperModel(a.modello, device="cpu", compute_type="int8"), 0, []
+    da, a_ = map(int, a.frasi.split("-")) if a.frasi else (1, 10 ** 6)
     for f in frasi:
+        if not da <= f["n"] <= a_:   # salta la frase ma tiene il conto dei suoi sottotitoli
+            i = 0
+            while i < len(f["testo"].split()):
+                i += len(srt[k][2].split()); k += 1
+            continue
         segs, _ = modello.transcribe(S.pcm16k(prj / "lavoro" / "voce" / f"{f['n']:03d}.wav"), language="it",
                                      word_timestamps=True, beam_size=5, condition_on_previous_text=False)
         w = [{"w": x.word.strip(), "a": x.start, "b": x.end, "p": x.probability} for s in segs for x in s.words]
@@ -101,7 +108,7 @@ def main():
             problemi.append(f["n"])
     if problemi:
         raise SystemExit(f"FERMO: frasi da controllare {problemi}")
-    print("SRT approvato: tutte le frasi entro 0,3 s.")
+    print("SRT approvato: " + (f"frasi {a.frasi}" if a.frasi else "tutte le frasi") + " entro 0,3 s.")
 
 
 if __name__ == "__main__":

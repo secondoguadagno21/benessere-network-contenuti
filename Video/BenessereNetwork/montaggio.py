@@ -80,7 +80,12 @@ def durata(path):
 
 
 def key(name):
-    v = os.environ.get(name, "").strip()
+    v = ""
+    segreti = BASE / ".secrets" / ".env"   # chiavi di QUESTO canale: vengono prima di quelle generiche del PC
+    if segreti.exists():
+        from dotenv import dotenv_values
+        v = (dotenv_values(segreti).get(name) or "").strip()
+    v = v or os.environ.get(name, "").strip()
     if not v and not FAKE:
         raise SystemExit(f"Manca {name}: inseriscila nel file .env (vedi .env.example).")
     return v
@@ -1648,7 +1653,8 @@ def controllo_seo(prj, p, desc, tag):
         check(kw in prime_parole, f"keyword detta nelle prime 20 parole del gancio")
         check(parlato.count(kw) >= 2, f"keyword detta almeno 2 volte nel video (ora {parlato.count(kw)})")
         check(kw in tagl, "keyword tra i tag")
-        check(("#" + kw.replace(" ", "").replace("&", "")) in d, f"hashtag #{kw.replace(' ', '')} in descrizione")
+        tagkw = "#" + re.sub(r"[^\w]", "", kw)   # l'apostrofo spezzerebbe l'hashtag
+        check(tagkw in d, f"hashtag {tagkw} in descrizione")
     check(norm(_pulisci(p.get("titolo", ""))) in tagl, "titolo intero tra i tag")
     for c in p.get("keyword_correlate", []):
         c = norm(c)

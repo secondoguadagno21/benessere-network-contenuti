@@ -1,0 +1,110 @@
+{
+  "stile": "mix",
+  "srt_base": "voce",
+  "sottotitoli_srt": "sottotitoli.srt",
+  "capitolo_intro": "Intro",
+  "finale_titolo": "ISCRIVITI AL CANALE",
+  "finale_bottone": "ISCRIVITI  +  CAMPANELLA",
+  "finale_righe": [
+    "Scrivi nei commenti: quale piatto ti ha steso?",
+    "I link sono nel primo commento"
+  ],
+  "link": "https://shop.benesserenetwork.com/prodotto/aloe-pesca/",
+  "articolo_previsto": "https://benesserenetwork.com/cosa-fare-dopo-un-abbuffata/",
+  "titolo": "Cosa fare dopo un'abbuffata: l'ERRORE del giorno dopo",
+  "descrizione": "Cosa fare dopo un'abbuffata? Il giorno dopo quasi tutti fanno lo stesso errore: saltare i pasti. In questo video ti racconto perché non conviene, cosa pesa davvero sulla bilancia e cosa mangiare il giorno dopo un'abbuffata, dalla colazione alla cena.\n\nVediamo anche se dopo un'abbuffata si ingrassa subito e perché il digiuno dopo un'abbuffata ti fa arrivare a sera con una fame doppia.\n\n💬 Vuoi capire se Aloe Pesca fa per te? Scrivimi su WhatsApp al +39 353 492 5348 👉 https://wa.me/393534925348\n\n🛒 Registrati come CLIENTE per riceverla a casa:\nhttps://etnawellness.com/register?sponsor=159231&tipo=cliente\n\n🚀 Registrati come INCARICATO se ti piacerebbe farla conoscere e costruirti un'attività tua:\nhttps://etnawellness.com/register?sponsor=6935367&tipo=incaricato\n\n📖 La scheda di Aloe Pesca:\n{LINK}\n\n⏱️ CAPITOLI\n{CAPITOLI}\n\n💬 Scrivimi nei commenti: qual è il piatto che ti ha steso ieri?\n🔔 Iscriviti al canale e attiva la campanella.\n\nℹ️ Chi parla è un Distributore Indipendente Etna Wellness. Aloe Pesca è un integratore alimentare: si usa secondo le indicazioni della confezione e non sostituisce una dieta varia ed equilibrata e uno stile di vita sano. In gravidanza, durante l'allattamento o se assumi farmaci, parlane prima con il tuo medico. Se le abbuffate sono frequenti o ti fanno stare male, chiedi aiuto al tuo medico: è la strada giusta. Le informazioni di questo video non sostituiscono il parere medico.\n\n🎵 Musica: We Wish You A Merry Xmas by Audionautix is licensed under a Creative Commons Attribution 4.0 license. https://creativecommons.org/licenses/by/4.0/\n\n#cosafaredopounabbuffata #santostefano #etnawellness",
+  "capitoli": {
+    "GANCIO": "Cosa fare dopo un'abbuffata",
+    "PARTE 1": "L'errore del giorno dopo",
+    "PARTE 2": "La bilancia esagera",
+    "PARTE 3": "Cosa mangiare oggi",
+    "PARTE 4": "Una mano alla pancia",
+    "CHIAMATA ALL'AZIONE": "In breve"
+  },
+  "etichette_sezioni": {
+    "PARTE 1": "L'errore",
+    "PARTE 2": "La bilancia",
+    "PARTE 3": "Cosa mangiare",
+    "PARTE 4": "Aloe Pesca"
+  },
+  "keyword": "cosa fare dopo un'abbuffata",
+  "keyword_correlate": [
+    "cosa mangiare il giorno dopo un'abbuffata",
+    "dopo un'abbuffata si ingrassa",
+    "digiuno dopo un'abbuffata"
+  ],
+  "ricerche": [
+    "cosa mangiare dopo un'abbuffata",
+    "cosa fare il giorno dopo un'abbuffata",
+    "dopo un'abbuffata come rimediare",
+    "cosa mangiare oggi"
+  ],
+  "tag": [
+    "abbuffata",
+    "santo stefano",
+    "abbuffate natale",
+    "dopo le feste",
+    "bilancia dopo le feste",
+    "aloe vera da bere",
+    "aloe pesca"
+  ],
+  "parole_evidenziate": {
+    "1": "bilancia",
+    "2": "giro",
+    "3": "errore",
+    "4": "pasti",
+    "5": "lasagne",
+    "6": "molla",
+    "7": "grasso",
+    "8": "sale",
+    "9": "settimana",
+    "10": "colazione",
+    "11": "zuppa",
+    "12": "acqua",
+    "13": "piedi",
+    "14": "ceni",
+    "15": "piatto",
+    "16": "avanzi",
+    "17": "affetto",
+    "18": "aloe",
+    "19": "lenitiva",
+    "20": "bicchiere",
+    "21": "medico",
+    "22": "cammini",
+    "23": "whatsapp",
+    "24": "incaricato",
+    "25": "iscriviti"
+  },
+  "pause_extra": {
+    "24": 1.0
+  },
+  "miniatura_frase": 1,
+  "miniatura_testo": [
+    "IERI HAI",
+    "ESAGERATO?"
+  ],
+  "miniatura_badge": "L'ERRORE DI OGGI",
+  "prodotto_schermo": {
+    "file": "assets/prodotti/aloe-pesca.png",
+    "nome": "ALOE PESCA",
+    "sfondo": "assets/prodotti/sfondi/tavolo-legno.jpg",
+    "scene": [
+      [
+        18,
+        2,
+        "vetrina"
+      ],
+      [
+        20,
+        0,
+        "accanto"
+      ]
+    ]
+  },
+  "musica_brani": [
+    "7 - NATALE/We Wish You A Merry Xmas - Audionautix.mp3",
+    "4 - CHILL E RITMO/Ascension - National Sweetheart.mp3",
+    "1 - ALLEGRA E DIVERTENTE/Como Vamos_ - Casa Rosa.mp3"
+  ],
+  "musica_crediti": "We Wish You A Merry Xmas by Audionautix is licensed under a Creative Commons Attribution 4.0 license. https://creativecommons.org/licenses/by/4.0/"
+}
