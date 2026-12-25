@@ -1,0 +1,110 @@
+{
+  "stile": "mix",
+  "srt_base": "voce",
+  "sottotitoli_srt": "sottotitoli.srt",
+  "capitolo_intro": "Intro",
+  "finale_titolo": "ISCRIVITI AL CANALE",
+  "finale_bottone": "ISCRIVITI  +  CAMPANELLA",
+  "finale_righe": [
+    "Scrivi nei commenti: panettone, pandoro o torrone?",
+    "I link sono nel primo commento"
+  ],
+  "link": "https://shop.benesserenetwork.com/prodotto/glypoint-drops/",
+  "articolo_previsto": "https://benesserenetwork.com/fame-nervosa-come-bloccarla/",
+  "titolo": "Fame nervosa a Natale: come BLOCCARLA con i dolci ancora in casa",
+  "descrizione": "Fame nervosa: come bloccarla quando in casa ci sono ancora panettone, torroni e cioccolatini? In questo video trovi tre mosse semplici per la fame nervosa a Natale, senza buttare via niente: dove mettere i dolci, quando mangiarli e cosa fare quando arriva la voglia.\n\nParliamo anche di fame nervosa la sera e di voglia di dolci dopo cena: la pausa di dieci minuti e la domanda da farti prima di aprire lo sportello.\n\n💬 Vuoi capire se GlyPoint fa per te? Scrivimi su WhatsApp al +39 353 492 5348 👉 https://wa.me/393534925348\n\n🛒 Registrati come CLIENTE per riceverlo a casa:\nhttps://etnawellness.com/register?sponsor=159231&tipo=cliente\n\n🚀 Registrati come INCARICATO se ti piacerebbe farlo conoscere e costruirti un'attività tua:\nhttps://etnawellness.com/register?sponsor=6935367&tipo=incaricato\n\n📖 La scheda di GlyPoint Drops:\n{LINK}\n\n⏱️ CAPITOLI\n{CAPITOLI}\n\n💬 Scrivimi nei commenti: panettone, pandoro o torrone, chi vince a casa tua?\n🔔 Iscriviti al canale e attiva la campanella.\n\nℹ️ Chi parla è un Distributore Indipendente Etna Wellness. GlyPoint Drops è un integratore alimentare: si usa secondo le indicazioni della confezione, mai a stomaco vuoto, e non sostituisce una dieta varia ed equilibrata e uno stile di vita sano. Contiene L-fenilalanina: non è adatto a chi ha la fenilchetonuria. Se prendi farmaci (soprattutto per la glicemia), sei in gravidanza o allatti, parlane prima con il tuo medico. Se la fame nervosa è frequente o ti fa stare male, chiedi aiuto al tuo medico. Le informazioni di questo video non sostituiscono il parere medico.\n\n🎵 Musica: O Christmas Tree (Jingle Punks), Flutter (The Grey Room / Clark Sims), Blue Skies (Silent Partner)\n\n#famenervosa #dolcidinatale #etnawellness",
+  "capitoli": {
+    "GANCIO": "Fame nervosa: come bloccarla",
+    "MOSSA 1": "Via dal tavolo",
+    "MOSSA 2": "Nel piatto, da seduto",
+    "MOSSA 3": "Dieci minuti e una domanda",
+    "GLYPOINT": "GlyPoint, come si usa",
+    "CHIAMATA ALL'AZIONE": "In breve"
+  },
+  "etichette_sezioni": {
+    "MOSSA 1": "Via dal tavolo",
+    "MOSSA 2": "Nel piatto",
+    "MOSSA 3": "Dieci minuti",
+    "GLYPOINT": "GlyPoint Drops"
+  },
+  "keyword": "fame nervosa",
+  "keyword_correlate": [
+    "fame nervosa a Natale",
+    "fame nervosa la sera",
+    "voglia di dolci dopo cena"
+  ],
+  "ricerche": [
+    "fame nervosa come bloccarla",
+    "come bloccare la fame nervosa",
+    "fame nervosa cosa fare",
+    "come resistere ai dolci di Natale",
+    "perché ho sempre voglia di dolci la sera"
+  ],
+  "tag": [
+    "dolci di natale",
+    "panettone",
+    "voglia di dolci",
+    "glypoint",
+    "integratore cromo"
+  ],
+  "parole_evidenziate": {
+    "1": "panettone",
+    "2": "fettina",
+    "3": "mosse",
+    "4": "tavolo",
+    "5": "umano",
+    "6": "sportello",
+    "7": "sedia",
+    "8": "seduto",
+    "9": "fetta",
+    "10": "siediti",
+    "11": "dieci",
+    "12": "fame",
+    "13": "minestrone",
+    "14": "tisana",
+    "15": "commenti",
+    "16": "medico",
+    "17": "glypoint",
+    "18": "cannella",
+    "19": "cromo",
+    "20": "gocce",
+    "21": "integratore",
+    "22": "farmaci",
+    "23": "pausa",
+    "24": "whatsapp",
+    "25": "incaricato",
+    "26": "iscriviti"
+  },
+  "pause_extra": {
+    "25": 1.0
+  },
+  "miniatura_frase": 1,
+  "miniatura_testo": [
+    "PANETTONE",
+    "ALLE 23?"
+  ],
+  "miniatura_badge": "3 MOSSE",
+  "prodotto_schermo": {
+    "file": "assets/prodotti/glypoint.png",
+    "nome": "GLYPOINT DROPS",
+    "sfondo": "assets/prodotti/sfondi/tavolo-legno.jpg",
+    "scene": [
+      [
+        17,
+        1,
+        "vetrina"
+      ],
+      [
+        20,
+        1,
+        "accanto"
+      ]
+    ]
+  },
+  "musica_brani": [
+    "7 - NATALE/O Christmas Tree (Instrumental) - Jingle Punks.mp3",
+    "4 - CHILL E RITMO/Flutter - The Grey Room _ Clark Sims.mp3",
+    "1 - ALLEGRA E DIVERTENTE/Blue Skies - Silent Partner.mp3"
+  ],
+  "musica_crediti": ""
+}
