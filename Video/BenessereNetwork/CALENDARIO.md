@@ -42,7 +42,7 @@ Dettagli (gancio, scaletta, avvertenze, articolo): `PROGRAMMAZIONE BENESSERE NET
 |---|---|---|---|---|
 | sab 26/12 | 2026-12-26_cosa-fare-dopo-un-abbuffata | Cosa fare dopo un'abbuffata: l'ERRORE del giorno dopo | Aloe Pesca | programmato 26/12 ore 9 (https://www.youtube.com/watch?v=yOsJ2X9ssTk) |
 | dom 27/12 | 2026-12-27_pancia-gonfia-dopo-mangiato | Pancia gonfia dopo mangiato? Le 5 ABITUDINI che la gonfiano a tavola | Enzimi e Paraprobiotici | da fare, data da spostare: il 27/12 esce Mani screpolate |
-| lun 28/12 | 2026-12-28_fame-nervosa-come-bloccarla | Fame nervosa a Natale: come BLOCCARLA con i dolci ancora in casa | GlyPoint Drops | video pronto il 25/12, aspetta l'ok di David (non caricato) |
+| lun 28/12 | 2026-12-28_fame-nervosa-come-bloccarla | Fame nervosa a Natale: come BLOCCARLA con i dolci ancora in casa | GlyPoint Drops | programmato 28/12/2026 ore 9:00, YouTube YRDbJ8b3Zv0; primo commento da mettere dopo l'uscita |
 | mar 29/12 | 2026-12-29_digestione-lenta | Digestione lenta e sonno dopo pranzo: 4 MOSSE per alzarti da tavola | Tea Dren Infuso Forte | da fare |
 | mer 30/12 | 2026-12-30_cenone-di-capodanno-senza-esagerare | Cenone di Capodanno: come arrivare a mezzanotte SENZA scoppiare | Shake Plus | programmato 30/12/2026 ore 9:00, YouTube yV6IDA0OiDM; primo commento da mettere dopo l'uscita |
 | sab 02/01 | 2027-01-02_detox-dopo-le-feste | Detox dopo le feste: cosa serve davvero e cosa è una BUFALA | Detox Basic (kit) | da fare |
