@@ -89,5 +89,28 @@
     "LE FIBRE",
     "TI MANCANO?"
   ],
-  "miniatura_badge": "25 G AL GIORNO"
+  "miniatura_badge": "25 G AL GIORNO",
+  "prodotto_schermo": {
+    "file": "assets/prodotti/superfibre.png",
+    "nome": "SUPERFIBRE",
+    "sfondo": "assets/prodotti/sfondi/tavolo-legno.jpg",
+    "foto": "assets/prodotti/superfibre_foto.jpg",
+    "scene": [
+      [
+        15,
+        -1,
+        "vetrina"
+      ],
+      [
+        17,
+        0,
+        "accanto"
+      ],
+      [
+        20,
+        -1,
+        "foto"
+      ]
+    ]
+  }
 }
