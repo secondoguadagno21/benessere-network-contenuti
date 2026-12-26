@@ -1,0 +1,93 @@
+{
+  "stile": "mix",
+  "srt_base": "voce",
+  "sottotitoli_srt": "sottotitoli.srt",
+  "capitolo_intro": "Intro",
+  "finale_titolo": "ISCRIVITI AL CANALE",
+  "finale_bottone": "ISCRIVITI  +  CAMPANELLA",
+  "finale_righe": [
+    "Scrivi nei commenti il tuo scambio facile",
+    "Link e WhatsApp nel primo commento"
+  ],
+  "link": "https://shop.benesserenetwork.com/prodotto/superfibre/",
+  "articolo_previsto": "fibre-alimentari",
+  "titolo": "Fibre alimentari: il TREND del 2027 che costa pochissimo (quante ne servono al giorno)",
+  "descrizione": "Fibre alimentari: quante ne servono al giorno e come arrivarci senza fare una dieta? In questo video ti spiego il trend benessere del 2027 che costa pochissimo: il numero da ricordare (almeno 25 g al giorno per un adulto), gli alimenti ricchi di fibre, 3 scambi facili per aumentarle dopo le feste e i 2 errori che fanno quasi tutti. Poi ti presento Superfibre, l'integratore di fibre di Etna Wellness che faccio conoscere quando la giornata è di corsa.\n\n🛒 Superfibre sullo shop: {LINK}\n\n💬 Vuoi capire come inserirlo nella tua giornata? Scrivimi su WhatsApp al +39 353 492 5348 👉 https://wa.me/393534925348\n\n🛒 Registrati come CLIENTE per riceverlo a casa:\nhttps://etnawellness.com/register?sponsor=159231&tipo=cliente\n\n🚀 Registrati come INCARICATO se ti piacerebbe farlo conoscere anche tu e costruirti un'attività tua:\nhttps://etnawellness.com/register?sponsor=6935367&tipo=incaricato\n\n⏱️ CAPITOLI\n{CAPITOLI}\n\n💬 Scrivimi nei commenti: qual è il tuo scambio facile per domani mattina?\n🔔 Iscriviti al canale e attiva la campanella.\n\nℹ️ Chi parla è un Distributore Indipendente Etna Wellness. Il valore di 25 g di fibre al giorno per un adulto è quello indicato da EFSA (2010) e dalle Linee guida per una sana alimentazione del CREA (2018). Superfibre è un integratore alimentare (ingredienti: destrina da mais, inulina, nopal - Opuntia ficus indica, cladodi): si usa secondo le indicazioni della confezione, 1 misurino al giorno in 200 ml di acqua, e non sostituisce una dieta varia ed equilibrata e uno stile di vita sano. Aumenta le fibre gradualmente e bevi a sufficienza. Se prendi farmaci, sei in gravidanza o allatti, o hai disturbi intestinali, parlane prima con il tuo medico. Le informazioni di questo video non sostituiscono il parere medico.\n\n#fibrealimentari #superfibre #etnawellness",
+  "capitoli": {
+    "GANCIO": "Fibre alimentari: il trend del 2027",
+    "PARTE 1": "Quante fibre al giorno",
+    "PARTE 2": "Come aumentare le fibre: 3 scambi",
+    "PARTE 3": "I 2 errori da evitare",
+    "SUPERFIBRE": "Superfibre: cos'è e come si usa",
+    "CHIAMATA ALL'AZIONE": "Il tuo prossimo passo"
+  },
+  "etichette_sezioni": {
+    "PARTE 1": "Quante al giorno",
+    "PARTE 2": "3 scambi",
+    "PARTE 3": "2 errori",
+    "SUPERFIBRE": "Superfibre"
+  },
+  "keyword": "fibre alimentari",
+  "keyword_correlate": [
+    "quante fibre al giorno",
+    "alimenti ricchi di fibre",
+    "come aumentare le fibre",
+    "integratore di fibre"
+  ],
+  "ricerche": [
+    "quante fibre bisogna mangiare al giorno",
+    "come aumentare le fibre nella dieta",
+    "cosa mangiare dopo le feste per sgonfiarsi",
+    "cosa succede se mangio poche fibre",
+    "integratore di fibre come si prende"
+  ],
+  "tag": [
+    "fibre alimentari",
+    "quante fibre al giorno",
+    "alimenti ricchi di fibre",
+    "come aumentare le fibre",
+    "integratore di fibre",
+    "fibre dopo le feste",
+    "superfibre",
+    "superfibre etna wellness",
+    "trend benessere 2027",
+    "inulina",
+    "Etna Wellness",
+    "Benessere Network"
+  ],
+  "parole_evidenziate": {
+    "1": "trend",
+    "2": "tagliare",
+    "3": "aggiungiamo",
+    "4": "venticinque",
+    "5": "sotto",
+    "6": "legumi",
+    "7": "scambi",
+    "8": "integrali",
+    "9": "legumi",
+    "10": "intera",
+    "11": "commenti",
+    "12": "errori",
+    "13": "piano",
+    "14": "acqua",
+    "15": "Superfibre",
+    "16": "inulina",
+    "17": "misurino",
+    "18": "medico",
+    "19": "WhatsApp",
+    "20": "incaricato",
+    "21": "iscriviti"
+  },
+  "pause_extra": {
+    "4": 1.0,
+    "6": 1.5,
+    "16": 1.5,
+    "20": 1.0
+  },
+  "miniatura_frase": 1,
+  "miniatura_testo": [
+    "LE FIBRE",
+    "TI MANCANO?"
+  ],
+  "miniatura_badge": "25 G AL GIORNO"
+}
