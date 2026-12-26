@@ -48,7 +48,7 @@ Dettagli (gancio, scaletta, avvertenze, articolo): `PROGRAMMAZIONE BENESSERE NET
 | sab 02/01 | 2027-01-02_detox-dopo-le-feste | Detox dopo le feste: cosa serve davvero e cosa è una BUFALA | Detox Basic (kit) | da fare |
 | dom 03/01 | 2027-01-03_come-smettere-di-mangiare-dolci | Come smettere di mangiare dolci dopo le feste (SENZA eliminarli) | GlyPoint Drops | da fare |
 | lun 04/01 | 2027-01-04_come-sgonfiare-la-pancia-dopo-le-feste | Come sgonfiare la pancia dopo le feste: 5 GESTI da fare ogni giorno | Tea Dren Mix | da fare |
-| mar 05/01 | 2027-01-05_fibre-alimentari | Fibre alimentari: il TREND del 2027 che costa pochissimo (scelto da David il 26/12 dall'analisi dei trend) | Superfibre | audio pronto 26/12/2026 (SRT sui tempi della voce gia' fatto), da montare |
+| mar 05/01 | 2027-01-05_fibre-alimentari | Fibre alimentari: il TREND del 2027 che costa pochissimo (scelto da David il 26/12 dall'analisi dei trend) | Superfibre | programmato mar 05/01/2027 ore 9:00, YouTube pOZq_RTeL_U; post Facebook programmato alle 9:05 (Metricool 486866038); il 05/01 alle 9:10 primo commento e video nella scheda Superfibre |
 | gio 07/01 | 2027-01-07_dieta-dopo-le-feste | Dopo l'Epifania: la settimana per RIPARTIRE, giorno per giorno | Enjoy Detox (kit) | da fare |
 | sab 09/01 | 2027-01-09_depurare-il-fegato | Depurare il fegato in 3 giorni? Ecco la VERITÀ | Olèo Active | da fare |
 | lun 11/01 | 2027-01-11_fame-nervosa-cosa-mangiare | Fame nervosa alle 17: la MERENDA che ti salva la cena | GlyPoint Drops | da fare |
