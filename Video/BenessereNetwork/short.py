@@ -9,6 +9,7 @@ PROGETTO/shorts.json:
   [{"id": "s1",
     "frasi": [1, 4, 6, 7, 8, 9, 10],      frasi del copione nell'ordine (voce gia' registrata); la prima e' il gancio
     "alto": "QUANTE FIBRE|TI SERVONO?",    gancio scritto enorme nei primi 2,6 s (| = a capo)
+    "tagli": {"1": {"fino": 2.75, "testo": "Solo la domanda?"}},  facoltativo: della frase 1 solo i primi secondi
     "titolo": "...",                       titolo YouTube (carica_short.py aggiunge #shorts)
     "descrizione": "..."}]                 facoltativa: altrimenti la scrive carica_short.py
 
@@ -140,6 +141,8 @@ def rendi(prj, cfg, p):
         shutil.rmtree(lav)
     lav.mkdir(parents=True)
     testi = copione(prj)
+    tagli = {int(k): v for k, v in cfg.get("tagli", {}).items()}
+    testi.update({n: v["testo"] for n, v in tagli.items()})
     evid = {int(k): v.lower() for k, v in p.get("parole_evidenziate", {}).items()}
     timeline = json.loads((prj / "lavoro" / "timeline.json").read_text())
     base = contenuto_pulito(prj)
@@ -148,7 +151,8 @@ def rendi(prj, cfg, p):
     pezzi_audio, finestre, t = [], [], 0.0
     for i, n in enumerate(cfg["frasi"]):
         out = lav / f"v{i:02d}.wav"
-        ff("-i", prj / "lavoro" / "voce" / f"{n:03d}.wav", "-af", f"atempo={TEMPO},apad=pad_dur={PAUSA}",
+        fino = ("-t", tagli[n]["fino"]) if n in tagli else ()
+        ff(*fino, "-i", prj / "lavoro" / "voce" / f"{n:03d}.wav", "-af", f"atempo={TEMPO},apad=pad_dur={PAUSA}",
            "-ar", "48000", "-ac", "2", out)
         d = durata(out)
         pezzi_audio.append(out); finestre.append((n, t, t + d - PAUSA)); t += d
@@ -179,6 +183,8 @@ def rendi(prj, cfg, p):
             v = vive(n) or vive(n + 1) or vive(n - 1) or [s for s in timeline if s["tipo"] == "video"]
             sc = [x for x in sc if x["tipo"] != "cartello"] if k == 0 and vive(n) else v[:1]
         t0, t1 = sc[0]["inizio"], sc[-1]["inizio"] + sc[-1]["durata"]
+        if n in tagli:
+            t1 = min(t1, t0 + tagli[n]["fino"])
         grafica = k > 0 and any(s["tipo"] == "cartello" or s.get("schermo") or s.get("parola") for s in sc)
         vel = (t1 - t0) / dur
         seg = lav / f"seg{len(segmenti):02d}.mp4"

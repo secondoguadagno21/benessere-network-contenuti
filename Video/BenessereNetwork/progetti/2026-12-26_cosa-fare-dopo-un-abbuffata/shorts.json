@@ -1,0 +1,24 @@
+[
+ {
+  "id": "s1",
+  "frasi": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   22
+  ],
+  "tagli": {
+   "1": {
+    "fino": 2.75,
+    "testo": "Ti stai chiedendo cosa fare dopo un'abbuffata?"
+   }
+  },
+  "alto": "HAI ESAGERATO|A TAVOLA?",
+  "titolo": "Dopo un'abbuffata non saltare i pasti: ecco cosa succede la sera 🍝",
+  "domanda": "Il giorno dopo un'abbuffata tu salti i pasti o mangi normale? Scrivilo qui sotto 👇"
+ }
+]
