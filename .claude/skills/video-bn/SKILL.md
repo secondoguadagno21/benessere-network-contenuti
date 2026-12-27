@@ -183,10 +183,22 @@ Prodotto fldM0Ao2sYwTz9h7q, Stato fldWxhNd7cSoGgrcM, Link bozza fld86NmYtwE4yS0N
 
 ## Repository e pulizia
 Repository dedicato: secondoguadagno21/benessere-network-contenuti, ramo `main` (ogni routine lavora sul
-proprio ramo e pubblica su main a fine giornata). `lavoro/voce/` si versiona SOLO finche' il contenuto non e'
-pubblicato (serve a riprendere il giorno dopo); quando il record diventa "Pubblicato", la routine di pubblicazione delle 13:00
-fa `git rm -r --cached` + cancella `progetti/<progetto>/lavoro/voce` e committa: restano copione, progetto.json,
-miniatura, youtube.json, testi e crediti. Cosi' il repository resta leggero anche con 4 video a settimana.
+proprio ramo e pubblica su main a fine giornata). `lavoro/voce/` (solo i wav numerati) RESTA versionata anche
+dopo la pubblicazione (regola del 27/12/2026, piano Short): ogni video lungo diventa 2-3 Short con la stessa voce,
+senza quota TTS. NON fare piu' `git rm` della voce dopo la pubblicazione. I file grandi (video.mp4, short_*.mp4,
+lavoro/media, inquadrature) restano fuori dal repository come sempre.
+
+## Short (dal 27/12/2026, priorita' del canale)
+Analisi del canale (Analytics set-dic 2026): gli Short sono l'unica fonte di persone nuove (971 visualizzazioni contro
+803 di tutti i video lunghi; dalla home dei video lunghi solo 75). Strategia e obiettivi: `Video/BenessereNetwork/STRATEGIA-CANALE.md`.
+- `short.py PROGETTO [id]`: Short 1080x1920 da `PROGETTO/shorts.json` usando voce e grafiche del video lungo
+  (serve `lavoro/` del montaggio: se manca, `montaggio.py visual` + `montaggio.py monta`, la voce e' gia' in cache).
+  Apertura su immagine viva con gancio giallo enorme; sottotitoli grandi 2-3 parole; voce x1,07; finale con la foto
+  di David e "Vuoi informazioni, acquistare i prodotti, o una consulenza? Il mio WhatsApp e' in descrizione"
+  (David vuole la sua faccia SOLO nel finale, mai per tutto il video).
+- `carica_short.py PROGETTO id --pubblica-alle ...|--subito|--commento`: titolo con #shorts, descrizione e primo
+  commento puntati al contatto (WhatsApp + shop). Esiti in `PROGETTO/shorts_youtube.json`.
+- Uno Short al giorno alle 18:30 (routine "Short del giorno"); coda in `Video/BenessereNetwork/SHORTS-CODA.md`.
 
 ## Blocchi di rete noti (container)
 Bloccati: `i.ytimg.com`, `drive.usercontent.google.com`, `media.canva.com` (anteprime firmate, non ingrandibili).
