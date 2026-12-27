@@ -11,7 +11,7 @@ Il video "Quanti caffe'" NON si usa (decisione di David del 26/12).
 | 1 | 2027-01-05_fibre-alimentari | s1 Quante fibre ti servono davvero | pubblicato 27/12, 3MToLA7imMc |
 | 2 | 2027-01-05_fibre-alimentari | s2 I 2 errori con le fibre | programmato 28/12 18:30, -AOWeBJTEG8 |
 | 3 | 2026-12-22_shake-plus-prezzo | s1 Quanto costa davvero a porzione | programmato 29/12 18:30, Z4bexg9dixQ |
-| 4 | 2026-12-26_cosa-fare-dopo-un-abbuffata | l'errore del giorno dopo un'abbuffata | da fare |
+| 4 | 2026-12-26_cosa-fare-dopo-un-abbuffata | l'errore del giorno dopo un'abbuffata | programmato 30/12 18:30, Ddl-AkpQEKA |
 | 5 | 2026-12-30_cenone-di-capodanno-senza-esagerare | arrivare a mezzanotte senza scoppiare (entro il 31/12) | da fare |
 | 6 | 2026-12-28_fame-nervosa-come-bloccarla | fame nervosa: dove metti i dolci (mossa 1) | da fare |
 | 7 | 2026-12-02_energia-dicembre | stanco appena sveglio? la luce del mattino | da fare |
