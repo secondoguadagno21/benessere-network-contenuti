@@ -1,5 +1,8 @@
 # Calendario video Benessere Network (approvato da David il 22/11/2026)
 
+> **PROGETTO IN PAUSA dal 01/01/2027 (decisione di David).** Nessuna routine deve creare, caricare o programmare
+> nuovi video o Short di questo canale finche' David non toglie questo avviso. I video gia' pubblicati restano online.
+
 Due video a settimana, MARTEDI e VENERDI, uscita su YouTube alle 9:00 (Europe/Rome) e post Facebook alla stessa ora.
 Linea: il catalogo dello shop abbinato al bisogno del periodo. Stile MIX (STILE-MIX.md). Colostro escluso.
 

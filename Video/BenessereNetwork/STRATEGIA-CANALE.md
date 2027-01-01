@@ -1,5 +1,8 @@
 # Strategia del canale YouTube Benessere Network (dal 27/12/2026, prova di 2 mesi)
 
+> **PROGETTO IN PAUSA dal 01/01/2027 (decisione di David).** Nessuna routine deve creare, caricare o programmare
+> nuovi video o Short di questo canale finche' David non toglie questo avviso. I video gia' pubblicati restano online.
+
 David ha affidato il canale a Claude il 27/12/2026 con autorizzazione piena. Priorita': visualizzazioni (80%),
 poi contatti e clienti. Verifica finale il 27/02/2027: se non funziona, si corregge o si chiude il progetto video.
 
@@ -48,3 +51,7 @@ aggiorna il registro qui sotto.
 ## Registro
 - 27/12/2026: analisi, pagina del canale aggiornata, generatore di Short (short.py, carica_short.py), primi 3 Short
   (1 pubblicato, 2 programmati), coda di 16 Short.
+- 01/01/2027: progetto in pausa (David): poche visualizzazioni e contatti, spazio ai canali con obiettivo monetizzazione.
+  Dati alla pausa: 4 Short in 5 giorni = 2.485 visualizzazioni (fibre 2 errori 1.295, abbuffata 1.031, quante fibre 114,
+  Shake Plus prezzo 45); video lunghi dal 22/12: 3-20 l'uno. Se si riparte: Short su errori comuni, non su prodotto e prezzo.
+  Coda ferma alla riga 5 (Capodanno, scaduta). Ancora programmato: video lungo fibre pOZq_RTeL_U, 05/01 ore 9:00.
